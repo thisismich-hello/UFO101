@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+.pnp.*
+.yarn/
+.pnpm-store/
+
+# build outputs
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# vercel
+.vercel/
+
+# coverage
+coverage/
+.nyc_output/
+
+# misc
+*.log
